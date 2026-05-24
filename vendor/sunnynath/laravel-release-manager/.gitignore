@@ -1,0 +1,7 @@
+/vendor/
+/.phpunit.cache/
+/.idea/
+/tests/Fixtures/runtime/
+.DS_Store
+Thumbs.db
+composer.lock
